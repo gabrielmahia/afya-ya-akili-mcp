@@ -1,4 +1,7 @@
 # afya-ya-akili-mcp
+
+> **Mental-health information only. Not therapy or medical advice.** This tool lists public services and rights information; it does not assess or treat anyone. If you or someone else is in danger, act now. In an emergency in Kenya, call **999** or **112**, or Kenya Red Cross **1199**. *Taarifa kwa jumla tu, si ushauri wa kitabibu.* Status: experimental, not clinically validated.
+
 <!-- mcp-name: io.github.gabrielmahia/afya-ya-akili-mcp -->
 
 [![afya-ya-akili-mcp Glama score](https://glama.ai/mcp/servers/gabrielmahia/afya-ya-akili-mcp/badges/score.svg)](https://glama.ai/mcp/servers/gabrielmahia/afya-ya-akili-mcp)
